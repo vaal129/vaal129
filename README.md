@@ -1,52 +1,90 @@
-<h1 align="center">Hola 👋, soy Valeria</h1>
-<h3 align="center">Desarrolladora apasionada por crear soluciones de software efectivas y modernas</h3>
+# 👋 ¡Hola! Soy Valeria Cuesta
+
+### 💻 Aprendiz de Análisis y Desarrollo de Software | SENA
+
+Soy estudiante del **Tecnólogo en Análisis y Desarrollo de Software**, actualmente en formación y desarrollando proyectos académicos y personales relacionados con programación, desarrollo web y bases de datos.
+
+Me caracterizo por mi **responsabilidad, organización, capacidad de aprendizaje y trabajo en equipo**. 🚀
 
 ---
 
-🎯 **Perfil Profesional**  
-Soy una profesional con habilidades para:
+## 🧑🏻‍💻 Sobre mí
 
-- 🔍 Analizar y modelar sistemas informáticos.  
-- 🧠 Diseñar soluciones de software basadas en requerimientos técnicos.  
-- 💻 Desarrollar aplicaciones en diversas plataformas.  
-- 🗂️ Gestionar proyectos de desarrollo de software.  
-- 🤝 Trabajar en equipo y comunicarme eficazmente.  
-- 🚀 Mantenerme actualizada en tecnologías emergentes.  
-- 💡 Impulsar proyectos de emprendimiento en el área de TI.
+- 🎓 Tecnólogo en Análisis y Desarrollo de Software — **SENA**
+- 💻 Interesada en el **desarrollo web y de software**
+- 🗄️ Con conocimientos en **bases de datos y SQL**
+- 🧩 Experiencia en proyectos académicos de desarrollo
+- 🚀 Actualmente buscando una oportunidad de **contrato de aprendizaje**
 
 ---
 
-### 🛠️ Tecnologías y herramientas que uso
+## 🛠️ Tecnologías y herramientas
 
-<div align="center">
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Qt_logo_2016.svg" width="40" alt="Qt for Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" alt="Bootstrap" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML" />
+### 💻 Lenguajes
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,java,python,html,css" />
+</p>
 
----
+### ⚙️ Frameworks y desarrollo
 
-### 📈 GitHub Stats
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,react,spring" />
+</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=radical" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=radical" alt="langs" />
+### 🗄️ Bases de datos
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" />
+</p>
+
+### 🔧 Herramientas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
 
-### 📫 ¿Dónde encontrarme?
+## 🚀 Proyectos destacados
 
-- ✉️ Correo: tuemail@dominio.com  
-- 💼 [LinkedIn](https://linkedin.com/in/TU_USUARIO)  
-- 🌐 [Portafolio](https://tusitio.com) *(opcional)*
+### 🚇 MetroMed
+
+Aplicación web desarrollada como proyecto académico para la consulta y reporte colaborativo del nivel de congestión del **Metro de Medellín**.
+
+**Tecnologías utilizadas:**
+
+`JavaScript` `Node.js` `React` `SQL`
+
+🔗 [Ver proyecto](#)
 
 ---
 
-💡 *"Transformo ideas en soluciones digitales. Siempre lista para el próximo reto."*
+## 📚 Actualmente estoy aprendiendo
+
+- 🔹 Desarrollo de aplicaciones web
+- 🔹 JavaScript y Node.js
+- 🔹 React
+- 🔹 Bases de datos y SQL
+- 🔹 Desarrollo de APIs
+- 🔹 Buenas prácticas de programación
+
+---
+
+## 📫 Contáctame
+
+<p>
+  <a href="mailto:TU_CORREO">
+    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/vaal129">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ✨ Gracias por visitar mi perfil ✨
+</p>
+  
